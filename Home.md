@@ -12,3 +12,6 @@ The fluid movement is nice in the game. Feels space like (the mouse feels like y
 —
 This player had trouble navigating around the solar system. The game feels very space like. Makes the user feel car sick. Once the player got user to the keys, it was nice to move around. The colours feel a bit too bright or too dark in the solar system. The navigation communicates the environment and is very enjoyable. It could be nice to see just the window of the spaceship to hint that the player in in one.
 — 
+The player was interested in going far out and seeing what happens. The player wanted to crash into the sun. The slow drift was nice. It feels low gravity. The glow of the planets was nice. The mouse movement made it feel very space like. Very realistic. Alien type planets would be nice. The navigation map would make it feel less immersive. 
+—
+Feels a lot like outer wilds. The resetting changing the planets was very nice for this player. The mouse movement is too fast (could be nice to have a bit of drag). No man’s sky. Not sure whether to press the space bar on the planet (thought it might reset the game). Take bits of outer wilds. 
